@@ -1,0 +1,13 @@
+includes:
+
+
+parameters:
+    paths:
+        - app
+    level: 5
+    reportUnmatchedIgnoredErrors: false
+    treatPhpDocTypesAsCertain: false
+    ignoreErrors:
+    excludePaths:
+        - vendor/*
+        - tests/*/vendor/*
